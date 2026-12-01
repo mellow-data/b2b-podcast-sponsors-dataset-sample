@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mellow-data/b2b-podcast-sponsor-audio-intel",
+  "description": "Query spoken B2B podcast sponsors, promo codes, landing domains, and ad timestamps.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/mellow-data/b2b-podcast-sponsors-dataset-sample",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://BAa78tZeq00qbqztu.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Apify API token (`Bearer <APIFY_TOKEN>`).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

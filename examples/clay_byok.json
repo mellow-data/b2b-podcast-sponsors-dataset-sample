@@ -1,0 +1,18 @@
+{
+  "clay_http_api_enrichment": {
+    "method": "POST",
+    "endpoint": "https://BAa78tZeq00qbqztu.apify.actor/query",
+    "headers": {
+      "Authorization": "Bearer YOUR_APIFY_TOKEN",
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "category": "B2B SaaS",
+      "onlySponsored": true,
+      "maxItems": 25
+    },
+    "write_to_table_list_path": "items",
+    "sculptor_spec_url": "https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel.md",
+    "note": "Server Actor automatically caps JSON payload under 200 KB for Clay cell limits."
+  }
+}
