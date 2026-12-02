@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # B2B Podcast Spoken Sponsors & Promo Codes Sample Dataset
 
-Sample of B2B SaaS, Tech, VC, and Finance podcast sponsors extracted directly from spoken podcast ad reads (pre-roll, mid-roll, post-roll) with exact timestamps and promo codes.
+Sample of B2B SaaS, Tech, VC, and Finance podcast sponsors extracted from podcast show notes (`4,200` episodes) and Whisper-transcribed spoken ad reads (`554` episodes) with promo codes and landing domains.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**4,754 records** as of 2026-12-01).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**4,754 records (`4,200` show-notes + `554` Whisper-transcribed episodes)**; query `GET https://api.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel](https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel) ($10 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net](https://mellowdata.net) (`https://api.mellowdata.net/v1/podcasts` | `https://api.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel](https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel) ($10 / 1,000 records)
 
 ## Common Use Cases
 
@@ -78,3 +84,7 @@ curl -X POST "https://BAa78tZeq00qbqztu.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/b2b-podcast-sponsor-audio-intel.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/b2b-podcast-sponsor-audio-intel
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net
+- Direct Edge REST Endpoint: `https://api.mellowdata.net/v1/podcasts` (health: `https://api.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://api.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
